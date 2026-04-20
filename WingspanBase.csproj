@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{BD36CA15-7CD6-4F99-9BCD-92DD90099F24}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>WingspanBase</RootNamespace>
+    <AssemblyName>WingspanBase</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="ActionIndicatorType.cs" />
+    <Compile Include="BeakProperty.cs" />
+    <Compile Include="BeakType.cs" />
+    <Compile Include="Bird.cs" />
+    <Compile Include="BirdProperties\BirdPropertiesSet.cs" />
+    <Compile Include="BirdProperties\BirdProperty.cs" />
+    <Compile Include="BirdProperties\BirdPropertyBeak.cs" />
+    <Compile Include="BirdProperties\BirdPropertyFood.cs" />
+    <Compile Include="BirdProperties\BirdPropertyHabitat.cs" />
+    <Compile Include="BirdProperties\BirdPropertyNest.cs" />
+    <Compile Include="BirdProperties\BirdPropertySize.cs" />
+    <Compile Include="BoardType.cs" />
+    <Compile Include="Cost.cs" />
+    <Compile Include="Expansion.cs" />
+    <Compile Include="ExpansionModule.cs" />
+    <Compile Include="FoodType.cs" />
+    <Compile Include="GameConstants.cs" />
+    <Compile Include="GoalBoardType.cs" />
+    <Compile Include="GoalNumber.cs" />
+    <Compile Include="HabitatProperty.cs" />
+    <Compile Include="HabitatsType.cs" />
+    <Compile Include="NestProperty.cs" />
+    <Compile Include="NestType.cs" />
+    <Compile Include="PowerType.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SizeComparer.cs" />
+    <Compile Include="SizeProperty.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
